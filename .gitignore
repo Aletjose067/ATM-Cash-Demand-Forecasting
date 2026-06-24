@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+venv/
+.env
+
+data/atmstxn.txt
+data/*.txt
+
+models/*.pkl
+
+.streamlit/
